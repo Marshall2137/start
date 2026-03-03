@@ -1,0 +1,5 @@
+# Global path to single directory.
+/marszalek/introduction/build
+
+# All cmake-build-debug directiories.
+cmake-build-debug
